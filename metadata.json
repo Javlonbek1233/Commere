@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Store",
+  "description": "A premium, Apple-inspired e-commerce React application featuring smooth animations, a structured product catalog, advanced filtering, interactive shopping cart, wishlist, checkout process, and a user dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
